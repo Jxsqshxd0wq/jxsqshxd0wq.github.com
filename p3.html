@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>การทดลอง</title>
+<style>
+/* พื้นหลังและฟอนต์หลัก */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0; /* ครีมอ่อน */
+    margin: 0;
+    padding: 0;
+}
+
+/* กรอบหลักของเว็บไซต์ */
+.tanaporn {
+    width: 1024px;
+    margin: 20px auto;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.25);
+    background-color: #faf6d4;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* ส่วนหัวเว็บ (Header) */
+header {
+    width: 100%;
+    height: 250px; /* เท่ากับขนาดรูป */
+    background-color: #fff3d6; /* ครีมอมเหลือง */
+    overflow: hidden;
+}
+header img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; 
+    display: block;
+}
+
+/* เมนูด้านซ้าย (Article) */
+article {
+    height: 500px;
+    background-color: #f6b26b; /* ส้มพีช */
+    float: left;
+    width: 25%;
+    padding-top: 20px;
+}
+article ul {
+    list-style-type: none;
+    padding-left: 20px;
+}
+article li {
+    margin-bottom: 12px;
+}
+
+/* ลิงก์เมนู */
+article a {
+    color: #fff; /* ตัวหนังสือขาว */
+    background-color: #f9c784; /* เหลืองส้มอ่อน */
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+article a:hover {
+    background-color: #e58e26; /* ส้มเข้มเมื่อ hover */
+}
+
+/* เนื้อหาหลัก (Aside) */
+aside {
+    height: 500px;
+    background-color: #faf6d4; /* ขาวอมครีม */
+    float: left;
+    width: 75%;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+aside h2 {
+    color: #e58e26; /* ส้มเข้ม */
+}
+aside table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+aside table, aside th, aside td {
+    border: 1px solid #ccc;
+}
+aside th, aside td {
+    padding: 8px;
+    text-align: center;
+}
+aside th {
+    background-color: #f9c784;
+    color: #fff;
+}
+
+/* ส่วนท้ายเว็บ (Footer) */
+footer {
+    height: 100px;
+    background-color: #f6b26b; /* ส้มพีชเหมือนเมนู */
+    text-align: center;
+    color: #fff;
+    line-height: 1.5;
+    padding: 20px;
+    clear: both;
+}
+aside img {
+    max-width: 100%;  /* ให้กว้างสุดไม่เกินขอบ aside */
+    height: auto;     /* ให้สัดส่วนภาพคงเดิม */
+    display: block;
+    margin: 10px auto; /* จัดกึ่งกลาง */
+    border-radius: 6px; /* มุมโค้ง (ใส่หรือไม่ก็ได้) */
+}
+
+</style>
+</head>
+<body>
+<div class="tanaporn">
+<section>
+
+<header>
+    <img src="header-chem.png" alt="Header Image">
+</header>
+
+<article>
+    <ul>
+        <li><a href="p1.html">แบบทดสอบก่อนเรียน</a></li>
+        <li><a href="p2.html">แบบฝึกทักษะ</a></li>
+        <li><a href="p3.html">การทดลอง</a></li>
+        <li><a href="p4.html">แบบทดสอบหลังเรียน</a></li>
+    </ul>
+</article>
+
+<aside>
+    <h2>กิจกรรมการทดลอง</h2>
+    <p><b>หัวข้อ:</b> การทดลองศึกษาผลของความเข้มข้น พื้นที่ผิว และอุณหภูมิต่ออัตราการเกิดปฏิกิริยาเคมี</p>
+
+    <h3>จุดประสงค์การทดลอง</h3>
+    <ol>
+        <li>1. ทำการทดลอง และอธิบายผลของความเข้มข้นของสาร พื้นที่ผิวของสาร อุณหภูมิ และตัวเร่งปฏิกิริยาซึ่งเป็นปัจจัยหลักที่มีผลต่ออัตราการเกิดปฏิกิริยาเคมี</li>
+        <li>2. เปรียบเทียบอัตราการเกิดปฏิกิริยาเคมีเมื่อมีการเปลี่ยนแปลงปัจจัยหลักที่มีผลต่ออัตราการเกิดปฏิกิริยาเคมี</li>
+    </ol>
+
+    <h3>วัสดุ อุปกรณ์ และสารเคมี</h3>
+    <ol>
+        <li>แคลเซียมคาร์บอเนต (CaCO₃) แบบผง</li>
+        <li>แคลเซียมคาร์บอเนต (CaCO₃) แบบเม็ด</li>
+        <li>สารละลายไฮโดรคลอริก (HCl) 0.2 M</li>
+        <li>สารละลายไฮโดรคลอริก (HCl) 0.5 M</li>
+        <li>กระบอกตวง 10 mL</li>
+        <li>บีกเกอร์ขนาด 100 mL</li>
+        <li>นาฬิกาจับเวลาหรือนาฬิกาที่มีเข็มวินาที</li>
+        <li>ตะเกียงแอลกอฮอล์พร้อมที่กั้นลม</li>
+    </ol>
+
+    <h3>วิธีการทดลอง</h3>
+    <ol>
+        <li>ชั่ง CaCO₃ แบบผง 0.1 g ใส่ในบีกเกอร์ใบที่ 1, 2 และ 4</li>
+        <li>ชั่ง CaCO₃ แบบเม็ด 0.1 g ใส่ในบีกเกอร์ใบที่ 3</li>
+        <li>เติม HCl 0.2 M ปริมาตร 10 mL ลงในบีกเกอร์ที่ 1 จับเวลาจนกระทั้งปฏิกิริยาเคมีสิ้นสุด และบันทึกผลการทดลอง</li>
+        <li>เติม HCl 0.5 M ปริมาตร 10 mL ลงในบีกเกอร์ที่ 2 จับเวลาจนกระทั้งปฏิกิริยาเคมีสิ้นสุด และบันทึกผลการทดลอง</li>
+        <li>เติม HCl 0.2 M ปริมาตร 10 mL ลงในบีกเกอร์ที่ 3 จับเวลาจนกระทั้งปฏิกิริยาเคมีสิ้นสุด และบันทึกผลการทดลอง</li>
+        <li>เติม HCl 0.2 M ปริมาตร 10 mL แช่ในน้ำอุ่น 1 นาที จากนั้นเติมลงในบีกเกอร์ที่ 4 จับเวลาจนกระทั้งปฏิกิริยาเคมีสิ้นสุด และบันทึกผลการทดลอง</li>
+		 <img src="6.png" alt="รูปการทดลอง">
+    </ol>
+
+    <h3>ผลการทดลอง</h3>
+    <table>
+        <tr>
+            <th>บีกเกอร์</th>
+            <th>การทดลอง</th>
+            <th>เวลา (s)</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>ผง CaCO₃ + HCl 0.2 M</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>ผง CaCO₃ + HCl 0.5 M</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>เม็ด CaCO₃ + HCl 0.2 M</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>ผง CaCO₃ + HCl 0.2 M (อุ่น)</td>
+            <td></td>
+        </tr>
+    </table>
+
+    <h3>สรุปผลการทดลอง</h3>
+    <p>
+        - <b>ผลของความเข้มข้น:</b> HCl ความเข้มข้นสูง (0.5 M) → ปฏิกิริยาเร็วกว่า 0.2 M<br>
+        - <b>ผลของพื้นที่ผิว:</b> CaCO₃ แบบผง (พื้นที่ผิวมาก) → ปฏิกิริยาเร็วกว่าแบบเม็ด<br>
+        - <b>ผลของอุณหภูมิ:</b> CaCO₃ ในสารละลายอุ่น → ปฏิกิริยาเร็วกว่าอุณหภูมิปกติ
+    </p>
+
+    <h3>คำถามท้ายการทดลอง</h3>
+    <ol>
+        <li>
+            ในแต่ละบีกเกอร์ปฏิกิริยาสิ้นสุดโดยใช้เวลาเท่ากันหรือไม่? <br>
+            <b>คำตอบ:</b> ไม่เท่ากัน <br>
+            - บีกเกอร์ 2 (HCl เข้มข้น) → เร็วกว่าใบที่ 1 <br>
+            - บีกเกอร์ 3 (CaCO₃ เม็ด) → ช้ากว่าใบที่ 1 <br>
+            - บีกเกอร์ 4 (อุ่น) → เร็วกว่าใบที่ 1
+        </li>
+        <li>
+            ความเข้มข้น พื้นที่ผิว และอุณหภูมิมีผลต่ออัตราการเกิดปฏิกิริยาเคมีอย่างไร? <br>
+            <b>คำตอบ:</b> 
+            ความเข้มข้นสูง → ปฏิกิริยาเร็วขึ้น, 
+            พื้นที่ผิวมาก → ปฏิกิริยาเร็วขึ้น, 
+            อุณหภูมิสูง → ปฏิกิริยาเร็วขึ้น
+        </li>
+    </ol>
+
+    <h3>ชวนคิด</h3>
+    <ol>
+        <li>
+            เมื่อใส่ผงแมกนีเซียม 0.5 g ลงในสารละลาย HCl 1.0 M ปริมาตร 10 mL และ 20 mL อัตราการเกิดปฏิกิริยาแตกต่างกันหรือไม่? <br>
+            <b>คำตอบ:</b> แตกต่างกัน ปริมาตร 10 mL จะเกิดปฏิกิริยาเร็วกว่า เพราะความเข้มข้นของ Mg ต่อ HCl สูงกว่า ทำให้การชนของอนุภาคมากขึ้น
+        </li>
+        <li>
+            ถ้าใช้สารละลายดังต่อไปนี้ อัตราการเกิดปฏิกิริยาใดมากที่สุด เพราะเหตุใด <br>
+            - HCl 1.0 M 10 mL <br>
+            - HCl 0.5 M 20 mL <br>
+            - HCl 0.2 M 50 mL <br>
+            <b>คำตอบ:</b> HCl 1.0 M 10 mL เร็วที่สุด เพราะมีความเข้มข้นสูง ทำให้อนุภาคชนกันบ่อย แม้ปริมาตรจะน้อยกว่า
+        </li>
+    </ol>
+</aside>
+
+<footer>
+    <h3>จัดทำโดย: คุณครูโสภา เสือรอด</h3>
+</footer>
+
+</section>
+</div>
+</body>
+</html>
